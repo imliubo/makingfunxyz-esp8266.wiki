@@ -4,6 +4,6 @@ Welcome to the makingfunxyz-esp8266 wiki!This wiki collects a variety of tutoria
 
 # makingfunxyz-esp8266-NonOS
 
-## [Tutorial](Non0S-Tutorial-list)
+## [Tutorial](Non0S-Tutorial-list_en)
 
 - []()
