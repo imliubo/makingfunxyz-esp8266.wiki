@@ -55,6 +55,7 @@ void loop() {
 ```
 一共5行代码就可以点亮一个LED，是不是很简单呢？那我们就下载程序到NodeMCU测试一下！首先我们先将NodeMCU用USB连接到电脑，看一下端口号记下来，然后依次选择**工具**->**端口**，选择NodeMCU的端口号。
 然后点击烧录代码的按钮。
+
 ![烧录](https://makingfun.oss-cn-qingdao.aliyuncs.com/wiki/esp8266_Arduino_source/%E7%83%A7%E5%BD%95.png)
 
 烧录前会先编译程序，编译程序需要一定时间，编译完成后会自动烧录程序带开发板。
