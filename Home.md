@@ -1,26 +1,24 @@
-Welcome to the makingfunxyz-esp8266 wiki!This wiki collects a variety of tutorials for developing ESP8266 methods, you can quickly choose one you like, and then start your IoT trip~
+欢迎来到makingfunxyz-esp8266开发wiki。这个wiki收集了各种开发ESP8266方式的教程，你可以选择任何一种你喜欢的方式去开发ESP8266，也欢迎你与我一起编辑这个wiki！
 
-*If not specifically pointed out, the hardware platform is using **NodeMCU***
-
-[中文](Home_CN)
+*每篇文章如果没有做特意说明，这里使用的硬件都是**NodeMCU***
 
 # makingfunxyz-esp8266-NonOS
 
-## [Tutorial](Non0S-Tutorial-list_en)
+## 入门篇
 
 - [ ] []()
 
-## [教程](Non0S-Tutorial-list_cn)
+## 基础篇
 
 - [ ] []()
 
 # makingfunxyz-esp8266-Arduino
 
-## [Tutorial](Arduino-Tutorial-list_en)
-
-- [ ] []()
-
-## [教程](Arduino-Tutorial-list_cn)
+## 入门篇
 
 - [x] [如何使用Arduino IDE开发ESP8266](Quick_Start_cn)
+- [ ] []()
+
+## 基础篇
+
 - [ ] []()
