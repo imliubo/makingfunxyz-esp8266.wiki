@@ -6,6 +6,12 @@
 
 # makingfunxyz-esp8266-NonOS(不带操作系统)
 
-## [教程](Non0S-Tutorial-list_CN)
+## [教程](Non0S-Tutorial-list_cn)
 
-- []()
+- [ ]
+
+# makingfunxyz-esp8266-Arduino
+
+## [教程](Arduino-Tutorial-list_cn)
+
+- [x] [如何使用Arduino IDE开发ESP8266](Quick_Start_cn)
