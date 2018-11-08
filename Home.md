@@ -2,7 +2,7 @@
 
 *每篇文章如果没有做特意说明，这里使用的硬件都是**NodeMCU***
 
-# makingfunxyz-esp8266-NonOS
+# esp8266-NonOS
 
 ## 入门篇
 
@@ -12,11 +12,11 @@
 
 - [ ] []()
 
-# makingfunxyz-esp8266-Arduino
+# esp8266-Arduino
 
 ## 入门篇
 
-- [x] [如何使用Arduino IDE开发ESP8266](Quick_Start_cn)
+- [x] [如何使用Arduino IDE开发ESP8266](Arduino_Quick_Start_cn)
 - [ ] []()
 
 ## 基础篇
